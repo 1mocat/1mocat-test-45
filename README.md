@@ -1,3 +1,3 @@
 # Workspace overview
 
-- `write/` — write compressor.
+- `write/` — write compressor. 
