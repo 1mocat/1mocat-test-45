@@ -1,3 +1,3 @@
 # TODO
 
-1. write — write compressor.
+1. write — write compressor. [done]
